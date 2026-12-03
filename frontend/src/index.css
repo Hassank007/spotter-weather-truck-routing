@@ -1,0 +1,98 @@
+html,
+body,
+#root {
+  height: 100%;
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  left: 8px;
+  top: -48px;
+  z-index: 3000;
+  padding: 8px 12px;
+  background: #0f172a;
+  color: #fff;
+  border-radius: 6px;
+}
+.skip-link:focus {
+  top: 8px;
+}
+
+/* Bilinear scaling of the 1-pixel-per-cell heatmap image gives the smooth blend. */
+.heatmap-overlay {
+  image-rendering: auto;
+  filter: blur(6px);
+  pointer-events: none;
+}
+
+.truck-icon {
+  background: none;
+  border: none;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.4));
+}
+
+.leaflet-container {
+  font: inherit;
+  background: #e5e7eb;
+}
+.leaflet-container :focus-visible {
+  outline: 3px solid #1d4ed8;
+  outline-offset: 2px;
+}
+
+.cp-popup {
+  min-width: 210px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+.cp-popup__title {
+  font-weight: 700;
+  font-size: 14px;
+}
+.cp-popup__eta {
+  color: #475569;
+  margin-bottom: 6px;
+}
+.cp-popup__level {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 12px;
+}
+.cp-popup dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 2px 10px;
+  margin: 8px 0;
+}
+.cp-popup dt {
+  color: #475569;
+}
+.cp-popup dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+.cp-popup ul {
+  margin: 6px 0;
+  padding-left: 18px;
+}
+.cp-popup p {
+  margin: 6px 0 0;
+}
+.cp-popup__muted {
+  color: #475569;
+  font-size: 12px;
+}

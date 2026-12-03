@@ -1,0 +1,14 @@
+# Render Blueprint: New > Blueprint > pick this repo. Free plan, Docker runtime.
+services:
+  - type: web
+    name: spotter-weather-truck-routing
+    runtime: docker
+    plan: free
+    region: oregon
+    healthCheckPath: /api/health/
+    autoDeploy: true
+    envVars:
+      - key: DJANGO_SECRET_KEY
+        generateValue: true
+      - key: DJANGO_DEBUG
+        value: "0"
