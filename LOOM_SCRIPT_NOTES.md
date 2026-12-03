@@ -2,6 +2,13 @@
 
 Not a script. Glance at these and say it in your own words. Rough timings in brackets.
 
+## Before you press record
+- Open the live Render URL a minute early (free instances sleep; the first load takes ~1 min).
+- Run one plan first so the weather cache is warm and the demo is instant.
+- Pick a trip with visible weather today (check a few; Dallas → Atlanta had a storm on 3 Dec).
+- Have open in tabs: the app, the GitHub repo (green CI tick), VS Code on `risk.py` / `ranking.py`, a terminal for `pytest`.
+- Browser zoom ~110 %, close notifications, hide bookmarks bar. Aim for 7-8 min.
+
 ## 1. The problem and the result (1 min)
 - A driver wants the safest of 3 routes, judged on the weather *when the truck gets there*, not the weather now.
 - Show the live app. Before recording, find a trip with real weather: run Dallas → Denver and Dallas → Atlanta
@@ -44,7 +51,8 @@ Not a script. Glance at these and say it in your own words. Rough timings in bra
 - Pure functions (risk, geometry, ranking, heatmap) vs. services with I/O; `planner.py` is the only place they meet.
 - Settings from env vars, Docker + Render blueprint, CI on every push (ruff, pytest, oxlint, vitest, build).
 - Accessibility: you are a Section 508 Trusted Tester. Mention text plus colour, labelled controls, focus handling,
-  live region, the table alternative to the map.
+  live region, the table alternative to the map. axe-core (WCAG 2.2 AA + best practice) reports 0 violations on the
+  empty form, the results, the checkpoint table, a map popup and at 375 px mobile width.
 - What you would do next: a truck-specific router (height/weight limits, e.g. a commercial API), hours-of-service
   breaks in the ETA, a "best departure time" search across the 48 h window, Redis in production.
 - Say plainly that you built it with Claude Code: you designed the approach and reviewed and tested every change.
